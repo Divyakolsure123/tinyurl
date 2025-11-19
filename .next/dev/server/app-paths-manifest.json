@@ -1,0 +1,7 @@
+{
+  "/[code]/page": "app/[code]/page.js",
+  "/api/links/[code]/route": "app/api/links/[code]/route.js",
+  "/api/links/route": "app/api/links/route.js",
+  "/code/[code]/page": "app/code/[code]/page.js",
+  "/page": "app/page.js"
+}
